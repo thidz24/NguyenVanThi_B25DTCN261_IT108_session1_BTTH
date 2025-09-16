@@ -1,0 +1,73 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram id="atm_flowchart" name="ATM Rút Tiền">
+    <mxGraphModel dx="1042" dy="722" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="start" value="Bắt đầu" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="330" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="input1" value="Nhập thẻ, PIN, số tiền cần rút" style="shape=parallelogram;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="110" y="130" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="process1" value="Xác thực thẻ và PIN" style="shape=rectangle;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="470" y="130" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="decision1" value="PIN hợp lệ?" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="414" y="270" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="output1" value="Thông báo: Sai PIN" style="shape=parallelogram;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="330" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="process2" value="Kiểm tra số dư tài khoản" style="shape=rectangle;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="500" y="410" width="180" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="decision2" value="Số dư đủ?" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="490" y="550" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="output2" value="Thông báo: Không đủ số dư" style="shape=parallelogram;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="570" width="180" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="process3" value="Trừ tiền trong tài khoản, ghi log" style="shape=rectangle;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="450" y="700" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="output3" value="Xuất tiền mặt, in biên lai, cập nhật số dư" style="shape=parallelogram;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="230" y="850" width="260" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="end" value="Kết thúc" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="300" y="1020" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" parent="1" source="start" target="input1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" parent="1" source="input1" target="process1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" parent="1" source="process1" target="decision1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" parent="1" source="decision1" target="output1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge5" parent="1" source="decision1" target="process2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge6" parent="1" source="process2" target="decision2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge7" parent="1" source="decision2" target="output2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge8" parent="1" source="decision2" target="process3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge9" parent="1" source="process3" target="output3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge10" parent="1" source="output3" target="end" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
